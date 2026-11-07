@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MP4 Saver for Panopto</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <img src="icons/icon-48.png" width="40" height="40" alt="">
+    <div>
+      <h1>MP4 Saver</h1>
+      <p>For Panopto recordings</p>
+    </div>
+  </header>
+  <main>
+    <section aria-labelledby="recording">
+      <div class="section-label">Current recording</div>
+      <h2 id="recording">Checking this tab…</h2>
+      <p id="details" role="status"></p>
+      <div id="options" class="options"></div>
+      <p id="sources" class="sources" role="status"></p>
+    </section>
+    <p id="feedback" class="feedback" role="status" hidden></p>
+  </main>
+  <footer>
+    <span>Saved through Chrome Downloads</span>
+    <button id="rescan" type="button" disabled>Check again</button>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "MP4 Saver for Panopto",
+  "version": "0.1.0",
+  "minimum_chrome_version": "109",
+  "description": "Save MP4 copies of Panopto recordings when the recording owner allows downloads.",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": {
+    "default_title": "MP4 Saver for Panopto",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
