@@ -1,4 +1,4 @@
-"""Create a deterministic Chrome Web Store ZIP from the extension directory."""
+"""Create a deterministic installation ZIP from the extension directory."""
 
 import json
 from pathlib import Path
